@@ -3,7 +3,7 @@
 
 <p align="center">
 I build and run production systems: partner integrations, data pipelines and AI agents.<br>
-Over ten years of programming, the last two at Vikey, a SaaS platform for property managers, hotels and vacation rentals.
+Over ten years of programming, since 2024 at Vikey, a SaaS platform for property managers, hotels and vacation rentals.
 </p>
 
 ## Selected projects
