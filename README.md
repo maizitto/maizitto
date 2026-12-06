@@ -6,6 +6,12 @@ I build and run production systems: partner integrations, data pipelines and AI 
 Over ten years of programming, the last two at Vikey, a SaaS platform for property managers, hotels and vacation rentals.
 </p>
 
+## Selected projects
+
+- **[FIT Studio](https://github.com/maizitto/fit-studio)** is a local Python app for inspecting FIT workouts and exporting structured JSON. [Try the built-in demo with synthetic workouts](https://github.com/maizitto/fit-studio#using-the-dashboard).
+- **[Shared Memory MCP](https://github.com/maizitto/shared-memory-mcp)** is an experimental Cloudflare Workers and D1 service that lets authorized AI assistants share context. [See the two-client example and its output](https://github.com/maizitto/shared-memory-mcp/tree/main/examples).
+- **[42Cursus](https://github.com/maizitto/42Cursus)** collects my 42 Roma projects in C. Start with [Minishell](https://github.com/maizitto/42Cursus/tree/main/minishell) or [cub3d](https://github.com/maizitto/42Cursus/tree/main/cub3d).
+
 ## What I work on
 
 **Integrations.** 30+ partner APIs in a multi-tenant platform (PMS and OTA systems, Stripe, Zoho CRM, Intercom). Webhook signature checks, event deduplication, idempotent operations, retry with backoff.
