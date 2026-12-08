@@ -8,7 +8,7 @@ Over ten years of programming, since 2024 at Vikey, a SaaS platform for property
 
 ## Selected projects
 
-- **[FIT Studio](https://github.com/maizitto/fit-studio)** is a local Python app for inspecting FIT workouts and exporting structured JSON. [Try the built-in demo with synthetic workouts](https://github.com/maizitto/fit-studio#using-the-dashboard).
+- **[FIT Studio](https://github.com/maizitto/fit-studio)** is a local library of your workouts that any AI assistant can read over MCP: it proposes plan changes, you approve or reject each one. [Try the sandbox with a guided tour](https://github.com/maizitto/fit-studio#sandbox-try-the-whole-flow-first).
 - **[Shared Memory MCP](https://github.com/maizitto/shared-memory-mcp)** is an experimental Cloudflare Workers and D1 service that lets authorized AI assistants share context. [See the two-client example and its output](https://github.com/maizitto/shared-memory-mcp/tree/main/examples).
 - **[42Cursus](https://github.com/maizitto/42Cursus)** collects my 42 Roma projects in C. Start with [Minishell](https://github.com/maizitto/42Cursus/tree/main/minishell) or [cub3d](https://github.com/maizitto/42Cursus/tree/main/cub3d).
 
@@ -26,9 +26,9 @@ Over ten years of programming, since 2024 at Vikey, a SaaS platform for property
 
 Most of my work is in private repositories, so this is the short version.
 
-- **AI support agent.** A RAG agent integrated with Intercom that answers customers and also works as a copilot for the support team. It handles 5,000+ conversations a month, with about half resolved without human intervention. Every conversation gets an outcome tag, so I can see where it fails.
+- **AI support agent.** A RAG agent integrated with Intercom that answers customers and also works as a copilot for the support team. It handles about 9,000 conversations a month, with about 4,000 resolved without human intervention. Every conversation gets an outcome tag, so I can see where it fails.
 - **Commercial task engine.** Built after the CEO asked to improve how the sales team works. It reads churn and subscription data every morning, creates prioritized tasks in the CRM, and measures which ones turned into new subscriptions. It ran daily for a year.
-- **Shared tool layer for agents.** About 31 tools that let AI agents read live account data, with read-only and destructive tools kept separate. Other engineers in my team reused it for a different assistant.
+- **Shared tool layer for agents.** 45+ tools that let AI agents read live account data, with read-only and destructive tools kept separate. Other engineers in my team reused it for a different assistant.
 
 ## How I work
 
