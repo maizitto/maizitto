@@ -8,7 +8,7 @@ Over ten years of programming, since 2024 at Vikey, a SaaS platform for property
 
 ## Selected projects
 
-- **[FIT Studio](https://github.com/maizitto/fit-studio)** is a local library of your workouts that any AI assistant can read over MCP: it proposes plan changes, you approve or reject each one. [Try the sandbox with a guided tour](https://github.com/maizitto/fit-studio#sandbox-try-the-whole-flow-first).
+- **[Sweatmark](https://github.com/maizitto/sweatmark)** (formerly FIT Studio) is one shared memory of your training for all your AI agents: they read it over MCP and propose plan changes, you approve or reject each one. [Try the sandbox with a guided tour](https://github.com/maizitto/sweatmark#sandbox-try-the-whole-flow-first).
 - **[Shared Memory MCP](https://github.com/maizitto/shared-memory-mcp)** is an experimental Cloudflare Workers and D1 service that lets authorized AI assistants share context. [See the two-client example and its output](https://github.com/maizitto/shared-memory-mcp/tree/main/examples).
 - **[42Cursus](https://github.com/maizitto/42Cursus)** collects my 42 Roma projects in C. Start with [Minishell](https://github.com/maizitto/42Cursus/tree/main/minishell) or [cub3d](https://github.com/maizitto/42Cursus/tree/main/cub3d).
 
